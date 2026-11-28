@@ -1,0 +1,2 @@
+SLADIMI — repository collection and maintenance credit.
+Original project code and upstream author credits are retained. This notice does not claim ownership of third-party source code or override original licenses.
